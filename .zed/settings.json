@@ -1,0 +1,29 @@
+{
+  "languages": {
+    "Rust": {
+      "language_servers": ["rust-analyzer"],
+      "formatter": {
+        "external": {"command": "cargo",
+          "arguments": ["check"]
+        }
+      }
+    },
+    "Slint": {
+      "language_servers": ["slint"],
+      "formatter": "language_server"
+    }
+  },
+  "format_on_save": "off",
+  "tab_size": 2,
+  "colorize_brackets": true,
+  "inlay_hints": {
+    "show_background": true,
+    "enabled": true
+  },
+  "show_whitespaces": "selection",
+  "line_ending": "enforce_lf",
+  "indent_guides": {
+    "background_coloring": "disabled",
+    "coloring": "indent_aware"
+  }
+}

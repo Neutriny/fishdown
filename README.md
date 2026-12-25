@@ -9,7 +9,7 @@
 fishdown = { git = "https://github.com/Neutriny/fishdown.git" }
 ```
 
-开源许可为 Unicense，即公共领域贡献
+开源许可为 Unlicense，即公共领域贡献
 
 如果你想要修改代码，请克隆到本机自行维护
 
